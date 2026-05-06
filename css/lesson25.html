@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        header,nav,footer{
+            width: 100%;
+            height: 15vh;
+        }
+        nav{
+            background-color: aqua;
+        }
+        header,footer{
+            background-color: blue;
+        }
+        main{
+            width: 100%;
+            height: 55vh;
+            display: flex;
+            background-color: brown;
+        }
+        main>.left{
+            width: 30%;
+            height: 100%;
+            background-color: greenyellow;
+        }
+        main>.right{
+            width: 70%;
+            height: 100%;
+            background-color: pink;
+        }
+        main> .right> .top,main> .right> .buttom{
+            width: 100%;
+            height: 50%;
+        }
+        main > .right > .top{
+            background-color: red;
+        }
+           main > .right > .buttom{
+            background-color: gold;
+        }
+        .item{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: aliceblue;
+        }
+
+    </style>
+    <header class="item">Header</header>
+    <nav class="item">Navigate</nav>
+    <main>
+        <div class="left item">Aside</div>
+        <div class="right">
+            <div class="top item">Content</div>
+            <div class="bottom item">Section</div>
+        </div>
+    </main>
+    <footer class="item">Footer</footer>
+</body>
+</html>

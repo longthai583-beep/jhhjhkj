@@ -1,0 +1,32 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.c{
+    margin: 0px;
+}
+.c h1{
+    color: blue;
+}
+.c h1::before{
+    content: "⭐";
+}
+.c h1::after{
+    content: "🤣";
+}
+.g3{
+    margin: 0px;
+    width: 100px;
+    height: 100px;
+}
+.g3 p::first-line{
+    color: antiquewhite;
+}
+.g3 p::selection{
+    background-color: aqua;
+    color: brown;
+}
+.g3 input::placeholder{
+    color: aqua;
+}

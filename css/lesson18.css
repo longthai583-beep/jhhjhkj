@@ -1,0 +1,33 @@
+a:visited{
+    color: rgb(0, 255, 89);
+}
+h1:first-child{
+    background-color: aqua;
+}
+h1:last-child{
+    background-color: red;
+}
+h1:nth-child{
+    background-color: azure;
+}
+h1:nth-child(3){
+    background-color: blue;
+}
+.e{
+    margin: 0px;
+}
+.e input{
+    width: 100px;
+    height: 100px;
+}
+e:checked text{
+}
+.c1{
+    margin: 0px;
+}
+.c1 h1{
+    color: aqua;
+}
+h1::before{
+    content: ⭐⭐;
+}

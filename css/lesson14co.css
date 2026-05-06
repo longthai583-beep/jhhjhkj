@@ -1,0 +1,25 @@
+*{
+    background-color: aqua;
+    @import url('https://fonts.googleapis.com/css2?family=Datatype:wght@100..900&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Playwrite+DK+Uloopet+Guides&display=swap');
+}
+.yu{
+    border: 1px solid black;
+    width: 700px;
+    height: 90%;
+}
+.dog{
+    color: #FFFFFF;
+    text-shadow: 0 0 10px #FFFFFF;
+    font-family: "Playwrite DK Uloopet Guides", cursive;
+    text-align: center;
+    text-shadow: 2px 2px 2px rgba(55, 206, 153, 0);
+}
+.control img{
+    width: 300px;
+    float: right;
+}
+
+
+
+
+

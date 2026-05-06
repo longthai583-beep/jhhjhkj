@@ -1,0 +1,54 @@
+/* *{
+    background-color: aqua;
+    color: rgb(144, 228, 17);
+    font-size: 40px;
+    font-weight: bold;
+    font-style: inherit;
+    text-align: center;
+@import url('https://fonts.googleapis.com/css2?family=Bayon&family=Bokor&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Datatype:wght@100..900&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+.col{
+      font-family: "Google Sans", sans-serif;
+}
+.col1{
+        font-family: "Datatype", monospace;
+}
+.col,.col1{
+    color: red;background-color: black;
+}
+.ty{
+    background-color: red;
+    color: blue;
+    text-align: left;
+    width: 500px;
+
+}
+} */
+ *{
+    font-size: 50px;
+    font-weight: bold;
+ }
+ .align{
+    width: 900px;
+    height: 90px;
+    background-color: aqua;
+    text-align: center;
+ }
+  .align1{
+    width: 900px;
+    height: 90px;
+    background-color: rgb(72, 0, 255);
+    text-align: left;
+ }
+  .align2{
+    width: 900px;
+    height: 90px;
+    background-color:rebeccapurple;
+    text-align: right;
+ }
+ a{
+    text-align: left;
+    margin-bottom: 1150px;
+    text-decoration: none;
+    text-shadow: 2px 2px 2px rgba(0, 42, 252, 0);
+ }

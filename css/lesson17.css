@@ -1,0 +1,61 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.a{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    transition: all 0.3s ease-in;
+}
+.a:hover{
+background-color: aqua;
+}
+.t{
+    color: red;
+}
+.a:hover .t{
+    color: purple;
+}
+.u{
+ width: 100px;
+ height: 100px;
+ background-color: aqua;
+}
+.u img{
+    width: 100px;
+    height: 100px;
+    display: none;
+}
+.u:hover img{
+   display: block;
+}
+.y{
+    width: 100px;
+    height: 50px;
+    background-color: chartreuse;
+}
+.y button{
+    background-color: chartreuse;
+}
+.y:active button{
+    background-color: cyan;
+}
+.y a{
+    font-size: 20px;
+}
+.y:active a{
+    color: rgb(224, 0, 0);
+}
+.fo{
+    padding: 0px;
+}
+.fo button{
+    width: 100px;
+    height: 100px;
+    background-color: brown;
+}
+.fo button:focus{
+    background-color: blue;
+}

@@ -1,0 +1,305 @@
+/**{
+     box-sizing: make sure the box say the same not even the text can change using auto
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* @import url('https://fonts.googleapis.com/css2?family=Datatype:wght@100..900&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Playwrite+DK+Uloopet+Guides&display=swap');
+.box{
+    margin: 100px 50px; */
+    /* contect */
+    /* width: 300px;
+    height: 200px; */
+    /* padding (inside space) */
+    /* padding-top: 65px;
+    padding-right: 25px;
+    padding-bottom: 20px;
+    padding-left: 25px; */
+    /* border */
+    /* border-radius: 12px;
+    border-top: 4px solid red;
+    border-bottom: 4px dashed blue;
+    border-left: 4px dotted burlywood;
+    border-right: 4px double yellow; */
+    /* font */
+      /* font-family: "Playwrite DK Uloopet Guides", cursive;
+    font-weight: 400;
+    font-style: normal;
+} */
+/* .test1{
+    width: 80%;
+    height: 600px;
+    background-color: brown;
+}
+.test2{
+    width: 80%;
+    height: 50%;
+    background-color: blue;
+} */
+ /* #auto{
+width: 200px;
+height: auto;
+background-color: aqua;
+ } */
+  /* .div1{
+    width: 300px;
+    height: 300px;
+      padding-top: 30px;
+    padding-bottom: 30px;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin: 20px 30px;
+    background-color: aqua;
+  }
+  .div2{
+    width: 260px;
+    height: 240px;
+
+    background-color: red;
+  } */
+/* .eika1{
+    margin: 0px 1000px;
+    width: 100px;
+    height: auto;
+    background-color: aqua;
+    padding:  10px 10px  20px  20px;
+}
+p{
+    color: rgba(60, 40, 206, 0.889); 
+}*/
+/* padding :30px,20px;
+padding :top-and-bottom left-and-right; */
+/* margin: top right bottom left;
+margin; 20px 20px 20px 20 px; */
+/* margin : 30px,             20px;
+margin :top-and-bottom left-and-right; */
+/* .cele{
+  margin-left: 100px;
+  width: 250px;
+  height: 250px;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px, rgb(51, 51, 51) 0px 0px 0px 3px;
+}
+#cele1{
+  width: 200px;
+  height: 200px;
+  padding-top: 30px;
+  padding-right: 10px;
+  padding-bottom: 10px;
+  padding-left: 10px;
+  
+} */
+ /* .gi{
+  margin-bottom: 20px;
+  margin-left: 500px;
+  width: 400px;
+  height: 500px;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px, rgb(51, 51, 51) 0px 0px 0px 3px;
+ padding: 5px;
+}
+
+ .gi1{
+  background-image: url(https://i.pinimg.com/736x/c8/94/1a/c8941a630d56637fb63c33e6896aa42e.jpg);
+  width: 95%;
+  height: 100%;
+  margin-left: 10px;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px, rgb(51, 51, 51) 0px 0px 0px 3px;
+  border-radius: 10px;
+  padding: 35px;
+ }
+ .gi2 img{
+  width: 300px;
+  height: 300px;
+  border-radius: 40px;
+
+ }
+ .gi3 p{
+  margin-top: 20px;
+  width: 300px;
+   font-family: "Playwrite DK Uloopet Guides", cursive;
+    font-size: 20px;
+    color: blue;
+   
+
+ }
+ .gi3 input{
+  margin-top: 5px;
+  width: 200px;
+  height: 50px;
+  background-color: aqua;
+ }
+ .gi3 h2{
+  margin-top: 10px;
+  width: 300px;
+  
+ } */
+/* use width instread of br like space to next line */
+/*.go1{
+width: 400px;
+height: 500px;
+box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px, rgb(51, 51, 51) 0px 0px 0px 3px;
+border-radius: 30px;
+margin-left: 10px;
+margin-bottom: 10px;
+background-color: white;
+
+
+}
+.go2 img{
+  padding: 10px 40px;
+  width: 400px;
+  height: 250px;
+  border-radius: 30px;
+}
+
+.go3{
+  border: 2px rgba(3, 1, 1, 0.636) solid ;
+  width: 400px;
+  height: 246px;
+  border-radius: 30px;
+  background-color: white;
+  margin-bottom: 30px;
+}
+.go3 h2{
+  color: black;
+  margin-top: 10px;
+  margin-left: 10px;
+}
+.go3 input{
+padding: 5px;
+color: black;
+background-color: white;
+margin-left: 10px;
+border-radius: 5px;
+border: 1px solid rgb(42, 39, 39);
+
+}
+.go3 p{
+  padding: 10px;
+font-family: "Playwrite DK Uloopet Guides", cursive;
+}
+#go4{
+  width: 200px;
+  height: 50px;
+  margin-left: 100px;
+  background-color: blue;
+}
+.go3 label{
+  padding-top: 100px;
+  font-size: 15px;
+  font-family: "Playwrite DK Uloopet Guides", cursive;
+}
+.go4{
+  dsiplay: flex;
+  align-items: center;       vartically align
+  justify-content: space-between; push them apart
+  max-width: 400px;
+}
+.P{
+  font-size: 15px;
+
+}
+.cart{
+    background-color: #20cfcf;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-size: 16px;
+
+}*/
+ /* vertically align */
+/* push them apart */
+.baimg{
+  background-attachment: fixed;
+  width: 100%;
+  height: 1000px;
+  margin: auto;
+  background-image: url(../img/unicorn-rainbow-3840x2160-25869.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  padding-top: 70px;
+}
+.box{
+  width: 600px;
+  height: 600px;
+  margin-left: auto;
+  backdrop-filter: blur(20px);
+  border-radius: 10px;
+}
+.login{
+  color: white;
+  padding-top: 30px;
+  text-align: center;
+  font-size: 50px;
+}
+.name{
+  padding: 30px 150px;
+}
+.name{
+  text-align: center;
+  color: aqua;
+  font-size: 20px
+}
+.sam{
+  padding-top: 20px;
+  background-color: transparent;
+}
+.sam input{
+  background-color: transparent;
+  width: 300px;
+  height: 50px;
+  color: white;
+  border: white solid 2px;
+  border-radius: 10px;
+}
+::placeholder{
+  color: white;
+  text-align: center;
+}
+.password{
+  padding: 10px 150px;
+}
+.password{
+  text-align: center;
+  color: aqua;
+  font-size: 20px
+}
+.tam{
+  padding-top: 20px;
+  background-color: transparent;
+}
+.tam input{
+  background-color: transparent;
+  width: 300px;
+  height: 50px;
+  color:black;
+  border: white solid 2px;
+  border-radius: 10px;
+}
+.Enter{
+  padding: 50px 50px;
+}
+.Enter button{
+    background-color: transparent;
+  width: 200px;
+  height: 50px;
+  outline: none;
+  color: white;
+  backdrop-filter: blur(50px);
+  border-radius: 20px;
+  border: black solid 2px;
+}
+
+
+
+
+
+
+
+
+

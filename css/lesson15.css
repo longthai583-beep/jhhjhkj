@@ -1,0 +1,156 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Datatype:wght@100..900&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Playwrite+DK+Uloopet+Guides&family=Playwrite+NZ+Guides&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    
+}
+.k{
+    margin: 10px;
+}
+.g1{
+    margin: auto;
+    width: 350px;
+    height: 600px;
+    background-color: wheat;
+    border-radius: 30px;
+}
+.g2{
+    padding: 0;
+}
+.g2 img{
+    width: 350px;
+    height: 300px;
+    border-radius: 30px;
+}
+.g3{
+    position: relative;
+    bottom: 290px;
+    left: 310px;
+}
+.g4{
+    position: relative;
+    bottom: 100px;
+    backdrop-filter: blur(20px);
+    border-radius: 20px;
+}
+.g4 h4{
+    position: relative;
+    bottom: 20px;
+}
+.g4 span{
+    position: relative;
+    bottom: 20px;
+}
+.c1{
+position: relative;
+bottom: 60px;
+left: 200px;
+font-size: 20px;
+}
+.c2{
+position: relative;
+bottom: 81px;
+left: 250px;
+font-size: 20px;
+}
+.c3{
+position: relative;
+bottom: 105px;
+left: 300px;
+font-size: 20px;
+}
+.l1{
+    width: 350px;
+    height: 75px;
+    background-color: white;
+    position: relative;
+    bottom: 170px;
+    border-radius: 20px;
+    padding: 13px 13px;
+}
+.l2{
+ margin: 0px;
+}
+.l2 i{
+    width: 40px;
+    height: 40px;
+    background-color: rgb(157, 157, 157);
+    border-radius: 50%;
+ font-size: 30px;
+ position: relative;
+ top: 5px;
+}
+.l2 p{
+    position: relative;
+    bottom: 10px;
+    left: 40px;
+}
+.l3{
+    margin: 0px;
+}
+.l3 i{
+    width: 40px;
+    height: 40px;
+    background-color: rgb(157, 157, 157);
+    border-radius: 50%;
+ font-size: 30px;
+ position: relative;
+ bottom: 52px;
+ left: 115px;
+}
+.l3 span{
+    position: absolute;
+    bottom: 33px;
+    left: 180px;
+}
+.l3 p{
+    position: relative;
+    bottom: 68px;
+    left: 170px;
+    
+}
+.l4{
+    margin: 0px;
+    position: relative;
+    bottom: 110px;
+    left: 230px;
+}
+.l4 i{
+    width: 40px;
+    height: 40px;
+    background-color: rgb(157, 157, 157);
+    border-radius: 50%;
+    font-size: 30px;
+}
+.l4 p{
+    position: relative;
+    bottom: 15px;
+    left: 40px;
+}
+.l4 span{
+    position: relative;
+    bottom: 8px;
+}
+.n1{
+    margin: 0px;
+    position: relative;
+    bottom: 170px;
+}
+.n1 p{
+    color: gray;
+}
+.b{
+   position: relative;
+   left: 15px;
+   bottom: 165px;
+}
+.b button{
+    width: 60px;
+    height: 25px;
+    border: none;
+    border-radius: 10px;
+}
+
+
